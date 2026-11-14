@@ -1,8 +1,8 @@
-- 👋 Hi, I’m @fdibie87
+- 👋 Hi, My name is Godsfavour Dibie 
 - 👀 I’m interested in Artificial Intelligence 
 - 🌱 I’m currently learning Python 
 - 💞️ I’m looking to collaborate on LinkedIn
-- 📫 How to reach me https://www.linkedin.com/in/godsfavourd-325803253/
+- 📫 How to reach me https://www.linkedin.com/in/godsfavour-dibie/
 - 😄 Pronouns: she/her
 - ⚡ Fun fact: ...
 
